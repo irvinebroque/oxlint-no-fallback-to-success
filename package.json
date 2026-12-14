@@ -1,0 +1,38 @@
+{
+  "name": "oxlint-no-fallback-to-success",
+  "version": "0.1.0",
+  "description": "Oxlint plugin disallowing default branches, chained ternaries, or fallthrough returns that map unknown status/outcome discriminants to success.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brendan Irvine-Broque",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/irvinebroque/oxlint-no-fallback-to-success.git"
+  },
+  "homepage": "https://github.com/irvinebroque/oxlint-no-fallback-to-success#readme",
+  "bugs": {
+    "url": "https://github.com/irvinebroque/oxlint-no-fallback-to-success/issues"
+  },
+  "exports": "./src/index.mjs",
+  "main": "./src/index.mjs",
+  "files": ["src", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "oxlint",
+    "oxlint-plugin",
+    "oxc",
+    "linter",
+    "fail-closed",
+    "exhaustiveness",
+    "switch",
+    "reliability"
+  ],
+  "peerDependencies": {
+    "oxlint": ">=1.0.0"
+  },
+  "devDependencies": {
+    "oxlint": "^1.97.0"
+  }
+}
